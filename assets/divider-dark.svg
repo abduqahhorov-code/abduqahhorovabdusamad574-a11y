@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 34" width="880" height="34" role="img" aria-label="Animated Signal Divider">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="17" x2="860" y2="17" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="20" y="15.5" width="180" height="3" rx="1.5" fill="url(#divGrad)">
+    <animate attributeName="x" values="20;680;20" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="440" cy="17" r="4" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5">
+    <animate attributeName="r" values="3.5;5.5;3.5" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

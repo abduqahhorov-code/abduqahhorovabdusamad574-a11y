@@ -1,91 +1,163 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="Abdusamad Abduqahhorov — Frontend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 326" width="880" height="326" role="img" aria-label="abduqahhorov-code — Abdusamad Abduqahhorov">
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1b2433" stroke-width="1"/>
+    <pattern id="heroGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#131c31" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glowA" cx="18%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    <radialGradient id="orb1" cx="16%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowB" cx="85%" cy="80%" r="50%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.18"/>
+    <radialGradient id="orb2" cx="84%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="55%" stop-color="#818cf8"/>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+      <animate attributeName="x1" values="-50%;100%;-50%" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="50%;200%;50%" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="surnameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
       <stop offset="100%" stop-color="#34d399"/>
     </linearGradient>
-    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f0f6fc"/>
-      <stop offset="75%" stop-color="#f0f6fc"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="878" height="262" rx="16"/>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="878" height="324" rx="18"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="880" height="264" fill="#0d1117"/>
-    <rect x="0" y="0" width="880" height="264" fill="url(#grid)" opacity="0.75"/>
-    <rect x="0" y="0" width="880" height="264" fill="url(#glowA)"/>
-    <rect x="0" y="0" width="880" height="264" fill="url(#glowB)"/>
-    <rect x="0" y="0" width="880" height="3" fill="url(#accentLine)"/>
-  </g>
-  <rect x="1" y="1" width="878" height="262" rx="16" fill="none" stroke="#263042" stroke-width="1.2"/>
+  <g clip-path="url(#heroClip)">
+    <rect x="0" y="0" width="880" height="326" fill="#070b14"/>
+    <rect x="0" y="0" width="880" height="326" fill="url(#heroGrid)" opacity="0.85"/>
+    <rect x="0" y="0" width="880" height="326" fill="url(#orb1)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="0" width="880" height="326" fill="url(#orb2)">
+      <animate attributeName="opacity" values="1;0.65;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
 
-  <!-- Top status & location bar -->
-  <g transform="translate(32, 28)">
-    <rect x="0" y="0" width="204" height="26" rx="13" fill="#064e3b" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
-    <circle cx="15" cy="13" r="4" fill="#34d399">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    <path id="trace1" d="M 0 264 L 220 264 L 248 236 L 542 236" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <path d="M 0 264 L 220 264 L 248 236 L 542 236" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-dasharray="48 480" stroke-linecap="round" opacity="0.9">
+      <animate attributeName="stroke-dashoffset" values="528;0" dur="3.4s" repeatCount="indefinite"/>
+    </path>
+
+    <path id="trace2" d="M 460 0 L 460 54 L 492 86 L 542 86" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <path d="M 460 0 L 460 54 L 492 86 L 542 86" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-dasharray="36 280" stroke-linecap="round" opacity="0.9">
+      <animate attributeName="stroke-dashoffset" values="316;0" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+
+    <rect x="0" y="0" width="880" height="3.5" fill="url(#sweepGrad)"/>
+  </g>
+  <rect x="1" y="1" width="878" height="324" rx="18" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+
+  <g transform="translate(52, 50)">
+    <circle cx="0" cy="0" r="22" fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-dasharray="6 4" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
     </circle>
-    <text x="27" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#34d399">OPEN TO FRONTEND ROLES</text>
-
-    <rect x="216" y="0" width="162" height="26" rx="13" fill="#172030" stroke="#2a374d" stroke-width="1"/>
-    <text x="230" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">Tashkent, Uzbekistan</text>
+    <circle cx="0" cy="0" r="16" fill="none" stroke="#818cf8" stroke-width="1.2" stroke-dasharray="18 8" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="12" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#22d3ee">AC</text>
   </g>
 
-  <!-- Main identity -->
-  <text x="32" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8" fill="url(#nameGrad)">Abdusamad Abduqahhorov</text>
-  <text x="32" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#94a3b8">Frontend Developer &amp; UI Engineer</text>
-  <text x="32" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#64748b">Crafting fast, tactile interfaces where code meets visual precision.</text>
+  <g transform="translate(88, 34)">
+    <rect x="0" y="0" width="166" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="14" y="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#22d3ee">@abduqahhorov-code</text>
 
-  <!-- Bottom tech & motto pills -->
-  <g transform="translate(32, 198)">
-    <rect x="0" y="0" width="94" height="30" rx="8" fill="#172030" stroke="#2a374d" stroke-width="1"/>
-    <circle cx="14" cy="15" r="3.5" fill="#38bdf8"/>
-    <text x="25" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f0f6fc">React 19</text>
-
-    <rect x="104" y="0" width="106" height="30" rx="8" fill="#172030" stroke="#2a374d" stroke-width="1"/>
-    <circle cx="118" cy="15" r="3.5" fill="#818cf8"/>
-    <text x="129" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f0f6fc">TypeScript</text>
-
-    <rect x="220" y="0" width="112" height="30" rx="8" fill="#172030" stroke="#2a374d" stroke-width="1"/>
-    <circle cx="234" cy="15" r="3.5" fill="#34d399"/>
-    <text x="245" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f0f6fc">Tailwind v4</text>
-
-    <rect x="342" y="0" width="122" height="30" rx="8" fill="#172030" stroke="#2a374d" stroke-width="1"/>
-    <circle cx="356" cy="15" r="3.5" fill="#fbbf24"/>
-    <text x="367" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f0f6fc">Node · Python</text>
+    <rect x="176" y="0" width="144" height="28" rx="14" fill="#064e3b" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="192" cy="14" r="4" fill="#34d399" filter="url(#softGlow)">
+      <animate attributeName="r" values="3.2;5;3.2" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.45;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="204" y="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399">OPEN TO WORK</text>
   </g>
 
-  <!-- Right side mini code-card -->
-  <g transform="translate(556, 32)">
-    <rect x="0" y="0" width="292" height="198" rx="12" fill="#131923" stroke="#263042" stroke-width="1.2"/>
-    <line x1="0" y1="32" x2="292" y2="32" stroke="#263042" stroke-width="1"/>
-    <circle cx="18" cy="16" r="4.5" fill="#ef4444" opacity="0.85"/>
-    <circle cx="34" cy="16" r="4.5" fill="#f59e0b" opacity="0.85"/>
-    <circle cx="50" cy="16" r="4.5" fill="#10b981" opacity="0.85"/>
-    <text x="150" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#64748b">engineer.config.ts</text>
+  <text x="32" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="-1.2" fill="#f8fafc">ABDUSAMAD</text>
+  <text x="32" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="-1.1" fill="url(#surnameGrad)">ABDUQAHHOROV</text>
 
-    <text x="16" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#818cf8">export const <tspan fill="#f0f6fc">profile</tspan> = &#123;</text>
-    <text x="28" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">role: <tspan fill="#38bdf8">"Frontend / UI"</tspan>,</text>
-    <text x="28" y="102" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">focus: <tspan fill="#34d399">"Motion &amp; DX"</tspan>,</text>
-    <text x="28" y="124" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">motto: <tspan fill="#fbbf24">"Code = Art"</tspan>,</text>
-    <text x="28" y="146" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">langs: [<tspan fill="#38bdf8">"EN"</tspan>, <tspan fill="#38bdf8">"UZ"</tspan>, <tspan fill="#38bdf8">"RU"</tspan>],</text>
-    <text x="28" y="168" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#94a3b8">shipped: <tspan fill="#34d399">true</tspan></text>
-    <text x="16" y="188" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#818cf8">&#125;;</text>
+  <rect x="32" y="178" width="190" height="3" rx="1.5" fill="url(#sweepGrad)">
+    <animate attributeName="width" values="120;240;120" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(32, 200)">
+    <rect x="0" y="0" width="474" height="34" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <text x="14" y="21.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#34d399">$</text>
+    <text x="28" y="21.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#94a3b8">whoami → <tspan fill="#f8fafc" font-weight="700">Frontend &amp; UI Engineer</tspan> · Tashkent, UZ</text>
+    <rect x="444" y="10" width="8" height="14" rx="1.5" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g transform="translate(32, 258)">
+    <rect x="0" y="0" width="102" height="30" rx="8" fill="#0f172a" stroke="#263449" stroke-width="1"/>
+    <circle cx="15" cy="15" r="3.5" fill="#22d3ee"/>
+    <text x="26" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">React 19</text>
+
+    <rect x="112" y="0" width="112" height="30" rx="8" fill="#0f172a" stroke="#263449" stroke-width="1"/>
+    <circle cx="127" cy="15" r="3.5" fill="#818cf8"/>
+    <text x="138" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">TypeScript</text>
+
+    <rect x="234" y="0" width="118" height="30" rx="8" fill="#0f172a" stroke="#263449" stroke-width="1"/>
+    <circle cx="249" cy="15" r="3.5" fill="#34d399"/>
+    <text x="260" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">Tailwind v4</text>
+
+    <rect x="362" y="0" width="128" height="30" rx="8" fill="#0f172a" stroke="#263449" stroke-width="1"/>
+    <circle cx="377" cy="15" r="3.5" fill="#fbbf24"/>
+    <text x="388" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f8fafc">Motion · API</text>
+  </g>
+
+  <g transform="translate(544, 30)">
+    <rect x="0" y="0" width="304" height="262" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.3"/>
+    <line x1="0" y1="36" x2="304" y2="36" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="18" cy="18" r="4.5" fill="#ef4444" opacity="0.88"/>
+    <circle cx="34" cy="18" r="4.5" fill="#f59e0b" opacity="0.88"/>
+    <circle cx="50" cy="18" r="4.5" fill="#10b981" opacity="0.88"/>
+    <text x="156" y="22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#94a3b8">AETHER // TELEMETRY</text>
+    <rect x="242" y="9" width="48" height="18" rx="9" fill="#082f49"/>
+    <text x="266" y="21.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#22d3ee">60 FPS</text>
+
+    <rect x="14" y="48" width="276" height="98" rx="10" fill="#090f1d" stroke="#1e293b" stroke-width="1"/>
+    <text x="24" y="66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#64748b">MOTION ENGINE · 20-BAND SIGNAL</text>
+    <g transform="translate(0, 2)">
+    <rect x="18" y="112" width="7" height="22" rx="3.5" fill="#22d3ee" opacity="0.88"><animate attributeName="height" values="6;22;10;16;6" dur="0.80s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="y" values="128;112;124;118;128" dur="0.80s" begin="0.00s" repeatCount="indefinite"/></rect>
+    <rect x="31" y="105" width="7" height="29" rx="3.5" fill="#818cf8" opacity="0.88"><animate attributeName="height" values="9;29;13;23;9" dur="1.02s" begin="0.11s" repeatCount="indefinite"/><animate attributeName="y" values="125;105;121;111;125" dur="1.02s" begin="0.11s" repeatCount="indefinite"/></rect>
+    <rect x="44" y="98" width="7" height="36" rx="3.5" fill="#34d399" opacity="0.88"><animate attributeName="height" values="12;36;16;30;12" dur="1.24s" begin="0.22s" repeatCount="indefinite"/><animate attributeName="y" values="122;98;118;104;122" dur="1.24s" begin="0.22s" repeatCount="indefinite"/></rect>
+    <rect x="57" y="91" width="7" height="43" rx="3.5" fill="#22d3ee" opacity="0.88"><animate attributeName="height" values="7;43;11;37;7" dur="1.46s" begin="0.33s" repeatCount="indefinite"/><animate attributeName="y" values="127;91;123;97;127" dur="1.46s" begin="0.33s" repeatCount="indefinite"/></rect>
+    <rect x="70" y="110" width="7" height="24" rx="3.5" fill="#818cf8" opacity="0.88"><animate attributeName="height" values="10;24;14;18;10" dur="1.68s" begin="0.44s" repeatCount="indefinite"/><animate attributeName="y" values="124;110;120;116;124" dur="1.68s" begin="0.44s" repeatCount="indefinite"/></rect>
+    <rect x="83" y="103" width="7" height="31" rx="3.5" fill="#34d399" opacity="0.88"><animate attributeName="height" values="13;31;17;25;13" dur="0.80s" begin="0.55s" repeatCount="indefinite"/><animate attributeName="y" values="121;103;117;109;121" dur="0.80s" begin="0.55s" repeatCount="indefinite"/></rect>
+    <rect x="96" y="96" width="7" height="38" rx="3.5" fill="#22d3ee" opacity="0.88"><animate attributeName="height" values="8;38;12;32;8" dur="1.02s" begin="0.66s" repeatCount="indefinite"/><animate attributeName="y" values="126;96;122;102;126" dur="1.02s" begin="0.66s" repeatCount="indefinite"/></rect>
+    <rect x="109" y="89" width="7" height="45" rx="3.5" fill="#818cf8" opacity="0.88"><animate attributeName="height" values="11;45;15;39;11" dur="1.24s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="y" values="123;89;119;95;123" dur="1.24s" begin="0.00s" repeatCount="indefinite"/></rect>
+    <rect x="122" y="108" width="7" height="26" rx="3.5" fill="#34d399" opacity="0.88"><animate attributeName="height" values="6;26;10;20;6" dur="1.46s" begin="0.11s" repeatCount="indefinite"/><animate attributeName="y" values="128;108;124;114;128" dur="1.46s" begin="0.11s" repeatCount="indefinite"/></rect>
+    <rect x="135" y="101" width="7" height="33" rx="3.5" fill="#22d3ee" opacity="0.88"><animate attributeName="height" values="9;33;13;27;9" dur="1.68s" begin="0.22s" repeatCount="indefinite"/><animate attributeName="y" values="125;101;121;107;125" dur="1.68s" begin="0.22s" repeatCount="indefinite"/></rect>
+    <rect x="148" y="94" width="7" height="40" rx="3.5" fill="#818cf8" opacity="0.88"><animate attributeName="height" values="12;40;16;34;12" dur="0.80s" begin="0.33s" repeatCount="indefinite"/><animate attributeName="y" values="122;94;118;100;122" dur="0.80s" begin="0.33s" repeatCount="indefinite"/></rect>
+    <rect x="161" y="87" width="7" height="47" rx="3.5" fill="#34d399" opacity="0.88"><animate attributeName="height" values="7;47;11;41;7" dur="1.02s" begin="0.44s" repeatCount="indefinite"/><animate attributeName="y" values="127;87;123;93;127" dur="1.02s" begin="0.44s" repeatCount="indefinite"/></rect>
+    <rect x="174" y="106" width="7" height="28" rx="3.5" fill="#22d3ee" opacity="0.88"><animate attributeName="height" values="10;28;14;22;10" dur="1.24s" begin="0.55s" repeatCount="indefinite"/><animate attributeName="y" values="124;106;120;112;124" dur="1.24s" begin="0.55s" repeatCount="indefinite"/></rect>
+    <rect x="187" y="99" width="7" height="35" rx="3.5" fill="#818cf8" opacity="0.88"><animate attributeName="height" values="13;35;17;29;13" dur="1.46s" begin="0.66s" repeatCount="indefinite"/><animate attributeName="y" values="121;99;117;105;121" dur="1.46s" begin="0.66s" repeatCount="indefinite"/></rect>
+    <rect x="200" y="92" width="7" height="42" rx="3.5" fill="#34d399" opacity="0.88"><animate attributeName="height" values="8;42;12;36;8" dur="1.68s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="y" values="126;92;122;98;126" dur="1.68s" begin="0.00s" repeatCount="indefinite"/></rect>
+    <rect x="213" y="111" width="7" height="23" rx="3.5" fill="#22d3ee" opacity="0.88"><animate attributeName="height" values="11;23;15;17;11" dur="0.80s" begin="0.11s" repeatCount="indefinite"/><animate attributeName="y" values="123;111;119;117;123" dur="0.80s" begin="0.11s" repeatCount="indefinite"/></rect>
+    <rect x="226" y="104" width="7" height="30" rx="3.5" fill="#818cf8" opacity="0.88"><animate attributeName="height" values="6;30;10;24;6" dur="1.02s" begin="0.22s" repeatCount="indefinite"/><animate attributeName="y" values="128;104;124;110;128" dur="1.02s" begin="0.22s" repeatCount="indefinite"/></rect>
+    <rect x="239" y="97" width="7" height="37" rx="3.5" fill="#34d399" opacity="0.88"><animate attributeName="height" values="9;37;13;31;9" dur="1.24s" begin="0.33s" repeatCount="indefinite"/><animate attributeName="y" values="125;97;121;103;125" dur="1.24s" begin="0.33s" repeatCount="indefinite"/></rect>
+    <rect x="252" y="90" width="7" height="44" rx="3.5" fill="#22d3ee" opacity="0.88"><animate attributeName="height" values="12;44;16;38;12" dur="1.46s" begin="0.44s" repeatCount="indefinite"/><animate attributeName="y" values="122;90;118;96;122" dur="1.46s" begin="0.44s" repeatCount="indefinite"/></rect>
+    <rect x="265" y="109" width="7" height="25" rx="3.5" fill="#818cf8" opacity="0.88"><animate attributeName="height" values="7;25;11;19;7" dur="1.68s" begin="0.55s" repeatCount="indefinite"/><animate attributeName="y" values="127;109;123;115;127" dur="1.68s" begin="0.55s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <rect x="14" y="156" width="276" height="58" rx="10" fill="#090f1d" stroke="#1e293b" stroke-width="1"/>
+    <text x="24" y="173" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#64748b">UI RESPONSE LATENCY · 0.4ms</text>
+    <path d="M 24 198 Q 52 180 80 196 T 136 194 T 192 188 T 248 197 L 278 190" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"/>
+    <circle r="4" fill="#34d399" filter="url(#softGlow)">
+      <animateMotion dur="2.6s" repeatCount="indefinite" path="M 24 198 Q 52 180 80 196 T 136 194 T 192 188 T 248 197 L 278 190"/>
+    </circle>
+
+    <text x="16" y="238" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">motto: <tspan fill="#fbbf24" font-weight="700">"Code is engineering, design is art."</tspan></text>
   </g>
 </svg>
