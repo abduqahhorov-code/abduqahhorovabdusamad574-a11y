@@ -118,13 +118,23 @@
   </picture>
 </div>
 
-### `04` · Телеметрия экосистемы
+### `04` · Телеметрия экосистемы и активность
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
     <img alt="Телеметрия экосистемы GitHub" src="./assets/metrics-dark.svg" width="880" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abduqahhorovabdusamad574-a11y/abduqahhorovabdusamad574-a11y/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abduqahhorovabdusamad574-a11y/abduqahhorovabdusamad574-a11y/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/abduqahhorovabdusamad574-a11y/abduqahhorovabdusamad574-a11y/output/github-contribution-grid-snake-dark.svg" width="880" />
   </picture>
 </div>
 
