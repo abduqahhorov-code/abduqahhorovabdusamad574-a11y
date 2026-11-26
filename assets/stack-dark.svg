@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 282" width="880" height="282" role="img" aria-label="Technical Stack Architecture">
+  <rect x="1" y="1" width="878" height="280" rx="16" fill="#0d1117" stroke="#263042" stroke-width="1.2"/>
+  <rect x="24" y="22" width="199" height="238" rx="12" fill="#131923" stroke="#263042" stroke-width="1.1"/>
+  <rect x="24" y="22" width="199" height="3" rx="1.5" fill="#38bdf8"/>
+  <rect x="36" y="38" width="28" height="20" rx="5" fill="#0c2d48"/>
+  <text x="50" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38bdf8">01</text>
+  <text x="72" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">Core Frontend</text>
+  <rect x="36" y="86" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="46" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">React 19</text>
+  <text x="46" y="114" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Hooks · SPA · Routing</text>
+  <rect x="36" y="128" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="46" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">TypeScript</text>
+  <text x="46" y="156" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Strict Types · Interfaces</text>
+  <rect x="36" y="170" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="46" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">JavaScript</text>
+  <text x="46" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">ES2024 · Async DOM</text>
+  <rect x="36" y="212" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="46" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">HTML5 / A11y</text>
+  <text x="46" y="240" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Semantic Architecture</text>
+  <rect x="235" y="22" width="199" height="238" rx="12" fill="#131923" stroke="#263042" stroke-width="1.1"/>
+  <rect x="235" y="22" width="199" height="3" rx="1.5" fill="#818cf8"/>
+  <rect x="247" y="38" width="28" height="20" rx="5" fill="#1e1b4b"/>
+  <text x="261" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#818cf8">02</text>
+  <text x="283" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">UI &amp; Motion</text>
+  <rect x="247" y="86" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="257" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Tailwind CSS v4</text>
+  <text x="257" y="114" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Design Tokens · Grid</text>
+  <rect x="247" y="128" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="257" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Framer Motion</text>
+  <text x="257" y="156" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Spring &amp; Reveal FX</text>
+  <rect x="247" y="170" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="257" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Custom Hooks</text>
+  <text x="257" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Scramble · Cursor · IO</text>
+  <rect x="247" y="212" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="257" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Responsive UI</text>
+  <text x="257" y="240" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Mobile-First Systems</text>
+  <rect x="446" y="22" width="199" height="238" rx="12" fill="#131923" stroke="#263042" stroke-width="1.1"/>
+  <rect x="446" y="22" width="199" height="3" rx="1.5" fill="#34d399"/>
+  <rect x="458" y="38" width="28" height="20" rx="5" fill="#064e3b"/>
+  <text x="472" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399">03</text>
+  <text x="494" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">Backend &amp; API</text>
+  <rect x="458" y="86" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="468" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Node.js / Express</text>
+  <text x="468" y="114" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">REST APIs · Middleware</text>
+  <rect x="458" y="128" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="468" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">MongoDB</text>
+  <text x="468" y="156" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Mongoose Schemas</text>
+  <rect x="458" y="170" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="468" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Auth &amp; Security</text>
+  <text x="468" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">JWT · bcrypt · OAuth</text>
+  <rect x="458" y="212" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="468" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Swagger / Joi</text>
+  <text x="468" y="240" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">OpenAPI · Validation</text>
+  <rect x="657" y="22" width="199" height="238" rx="12" fill="#131923" stroke="#263042" stroke-width="1.1"/>
+  <rect x="657" y="22" width="199" height="3" rx="1.5" fill="#fbbf24"/>
+  <rect x="669" y="38" width="28" height="20" rx="5" fill="#451a03"/>
+  <text x="683" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fbbf24">04</text>
+  <text x="705" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#f0f6fc">Bots &amp; Tooling</text>
+  <rect x="669" y="86" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="679" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Python / aiogram</text>
+  <text x="679" y="114" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Async Telegram Bots</text>
+  <rect x="669" y="128" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="679" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Media Pipeline</text>
+  <text x="679" y="156" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">yt-dlp · FFmpeg · STT</text>
+  <rect x="669" y="170" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="679" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Vite &amp; Git</text>
+  <text x="679" y="198" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Fast Builds · Branches</text>
+  <rect x="669" y="212" width="175" height="34" rx="7" fill="#0b0f17" stroke="#263042" stroke-width="0.9"/>
+  <text x="679" y="227" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">Cloud Deploy</text>
+  <text x="679" y="240" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#64748b">Vercel · Render</text>
+</svg>
